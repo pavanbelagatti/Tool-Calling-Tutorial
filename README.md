@@ -1,7 +1,7 @@
 ## 🚀 Tool Calling AI Assistant — Python + OpenAI + Streamlit
 
 A complete, beginner-friendly, real-world tutorial on building Tool-Calling AI Assistants that fetch live data using multiple APIs.
-This project demonstrates how to connect an LLM to real-world tools like weather, air quality, AI news, crypto prices, currency conversion, memes, jokes, advice, dictionary meanings, and more — all inside a clean Streamlit UI.
+This project demonstrates how to connect an LLM to real-world tools like weather, air quality, AI news, crypto prices, currency conversion, memes, jokes, advice, dictionary meanings, and more — all inside a clean Streamlit UI. Test it!
 
 ## ✨ Features
 🔥 Real-World Tool Calls
