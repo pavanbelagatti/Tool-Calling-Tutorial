@@ -1,0 +1,21 @@
+name: Demo approval (tutorial only)
+on:
+  workflow_dispatch:
+    inputs:
+      pr_number:
+        description: PR number to approve
+        required: true
+permissions:
+  pull-requests: write
+jobs:
+  approve:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Approve PR as github-actions[bot]
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: >
+          gh pr review "${{ inputs.pr_number }}"
+          --approve
+          --body "Demo approval for the Port merge readiness tutorial."
+          --repo "${{ github.repository }}"
