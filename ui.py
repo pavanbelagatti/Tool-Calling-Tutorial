@@ -9,6 +9,7 @@ st.set_page_config(
 )
 
 st.title("🤖 AI Tool-Calling Assistant")
+st.write("Ask a question in plain English, and the AI picks the right tool, calls a live API, and shows you the result.")
 st.caption(
     "Weather • News • Crypto • Forex • Fun Facts • Jokes • Advice • Memes • Dictionary • IP Info • Cats & Dogs • GitHub"
 )
