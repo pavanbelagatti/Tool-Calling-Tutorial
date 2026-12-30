@@ -41,7 +41,7 @@ FUNCTIONS = [
     },
     {
         "name": "get_weather",
-        "description": "Get weather + umbrella/jacket advice.",
+        "description": "Get the current weather for a city, with advice on whether to take an umbrella or a jacket.",
         "parameters": {
             "type": "object",
             "properties": {"city": {"type": "string"}},
